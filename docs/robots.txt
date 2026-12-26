@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toorbo1.github.io/libernet-vpn-guide/sitemap.xml
